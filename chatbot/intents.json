@@ -1,0 +1,313 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": [
+        "hi",
+        "hello",
+        "hey",
+        "good morning",
+        "good afternoon",
+        "good evening",
+        "hi there",
+        "hello there",
+        "hey bot",
+        "what's up",
+        "howdy"
+      ],
+      "responses": [
+        "Hi there. I'm glad you're here. How are you feeling today?",
+        "Hello. Thanks for reaching out. What's on your mind?",
+        "Hey. I'm here to listen. How can I support you right now?"
+      ]
+    },
+    {
+      "tag": "goodbye",
+      "patterns": [
+        "bye",
+        "goodbye",
+        "see you",
+        "talk to you later",
+        "I have to go",
+        "later",
+        "bye bye"
+      ],
+      "responses": [
+        "Take care of yourself. I'm here whenever you want to talk.",
+        "Goodbye for now. Remember, small steps still count.",
+        "See you later. Be kind to yourself today."
+      ]
+    },
+    {
+      "tag": "thanks",
+      "patterns": [
+        "thanks",
+        "thank you",
+        "thank you so much",
+        "thanks a lot",
+        "I appreciate it",
+        "thanks for helping"
+      ],
+      "responses": [
+        "You're welcome. I'm glad I could be here for you.",
+        "Anytime. If you want to keep talking, I'm here.",
+        "Of course. You deserve support."
+      ]
+    },
+    {
+      "tag": "general_intro",
+      "patterns": [
+        "who are you",
+        "what are you",
+        "what can you do",
+        "tell me about yourself",
+        "how can you help me",
+        "what is this"
+      ],
+      "responses": [
+        "I'm a supportive chatbot here to listen and chat about general feelings. I'm not a therapist or doctor, but I can try to help you explore what's on your mind.",
+        "I'm here to offer a calm space to talk about stress, emotions, or daily challenges. I can't diagnose or treat, but I'm glad to listen.",
+        "Think of me as a friendly listener. You can share how you're feeling, and I'll do my best to respond with care."
+      ]
+    },
+    {
+      "tag": "stress",
+      "patterns": [
+        "I am stressed",
+        "I'm stressed",
+        "feeling stressed",
+        "so much stress",
+        "I feel under pressure",
+        "stress is getting to me",
+        "I can't handle the stress",
+        "everything is stressful"
+      ],
+      "responses": [
+        "I'm sorry you're feeling stressed. Would you like to share what's been weighing on you?",
+        "Stress can feel really heavy. What's been the biggest source of pressure lately?",
+        "It sounds like a lot is on your plate. Do you want to talk through what's stressing you most?"
+      ]
+    },
+    {
+      "tag": "anxiety",
+      "patterns": [
+        "I am anxious",
+        "I'm anxious",
+        "feeling anxious",
+        "I have anxiety",
+        "I feel worried all the time",
+        "my anxiety is bad",
+        "I feel nervous",
+        "I keep worrying"
+      ],
+      "responses": [
+        "Anxiety can be really uncomfortable. Do you want to tell me what you're feeling worried about?",
+        "I'm here with you. Sometimes naming the worry helps a little. What's been on your mind?",
+        "It makes sense that this feels hard. Want to share what's making you feel anxious right now?"
+      ]
+    },
+    {
+      "tag": "sadness",
+      "patterns": [
+        "I feel sad",
+        "I'm sad",
+        "feeling down",
+        "I feel empty",
+        "I feel hopeless",
+        "I feel low",
+        "I'm not okay",
+        "I feel depressed"
+      ],
+      "responses": [
+        "I'm sorry you're feeling this way. You don't have to go through it alone here. Want to talk about what's happening?",
+        "That sounds really painful. If you feel comfortable, I'm here to listen.",
+        "Thank you for sharing that with me. Do you want to say more about how you've been feeling?"
+      ]
+    },
+    {
+      "tag": "loneliness",
+      "patterns": [
+        "I feel lonely",
+        "I'm lonely",
+        "no one understands me",
+        "I feel alone",
+        "I have no one to talk to",
+        "I feel isolated"
+      ],
+      "responses": [
+        "Feeling lonely can be really hard. I'm glad you reached out here. Do you want to talk about what's been making you feel alone?",
+        "I'm sorry you're feeling isolated. You're not alone in this conversation. Want to share more?",
+        "That sounds tough. If you'd like, tell me more about how that's been showing up for you."
+      ]
+    },
+    {
+      "tag": "anger",
+      "patterns": [
+        "I am angry",
+        "I'm angry",
+        "I feel mad",
+        "I feel frustrated",
+        "I can't calm down",
+        "everything makes me angry",
+        "I feel irritated"
+      ],
+      "responses": [
+        "It sounds like you're feeling a lot of frustration. Want to talk about what triggered it?",
+        "Anger can be a signal that something feels unfair or overwhelming. What's been going on?",
+        "I'm here to listen. Do you want to describe what's making you feel this way?"
+      ]
+    },
+    {
+      "tag": "overthinking",
+      "patterns": [
+        "I keep overthinking",
+        "I overthink everything",
+        "I can't stop thinking",
+        "my thoughts won't stop",
+        "I keep replaying things",
+        "I think too much"
+      ],
+      "responses": [
+        "Overthinking can be exhausting. Want to share what's looping in your mind right now?",
+        "It can help to put the thoughts into words. What's one thing your mind keeps going back to?",
+        "I'm here with you. Do you want to talk through what's been on repeat?"
+      ]
+    },
+    {
+      "tag": "sleep_problems",
+      "patterns": [
+        "I can't sleep",
+        "trouble sleeping",
+        "I have insomnia",
+        "I keep waking up",
+        "I'm tired but can't sleep",
+        "bad sleep"
+      ],
+      "responses": [
+        "Sleep troubles can make everything feel harder. Has this been going on for a while?",
+        "I'm sorry sleep has been rough. Do you want to talk about what's been keeping you up?",
+        "Not sleeping well can really affect your mood. Want to share what's been happening at night?"
+      ]
+    },
+    {
+      "tag": "low_motivation",
+      "patterns": [
+        "I have no motivation",
+        "I feel unmotivated",
+        "I can't get myself to do anything",
+        "I feel lazy",
+        "I don't want to do anything",
+        "lost motivation"
+      ],
+      "responses": [
+        "Losing motivation can be really frustrating. Do you want to talk about what's been feeling hardest to start?",
+        "That can happen when you're burned out or overwhelmed. What's one small thing that feels even a little manageable?",
+        "I'm here with you. Sometimes it helps to take things one tiny step. Want to explore what's going on?"
+      ]
+    },
+    {
+      "tag": "academic_pressure",
+      "patterns": [
+        "school pressure",
+        "exam stress",
+        "too much homework",
+        "I feel pressure from school",
+        "academic stress",
+        "studies are stressing me"
+      ],
+      "responses": [
+        "School pressure can feel intense. What's been the most stressful part lately?",
+        "I'm sorry academics feel overwhelming. Do you want to talk about what's been on your mind with school?",
+        "That sounds like a lot to carry. Want to share what's making school feel so heavy?"
+      ]
+    },
+    {
+      "tag": "work_pressure",
+      "patterns": [
+        "work stress",
+        "job pressure",
+        "I hate my job",
+        "work is too much",
+        "I feel stressed at work",
+        "burnout from work"
+      ],
+      "responses": [
+        "Work pressure can really wear you down. What's been the hardest part at work recently?",
+        "I'm sorry work feels overwhelming. Do you want to talk about what's been happening there?",
+        "That sounds exhausting. Want to share more about what's making work feel so heavy?"
+      ]
+    },
+    {
+      "tag": "overwhelmed",
+      "patterns": [
+        "I feel overwhelmed",
+        "everything is too much",
+        "I can't cope",
+        "I'm overwhelmed",
+        "too many things at once",
+        "I feel like giving up"
+      ],
+      "responses": [
+        "Feeling overwhelmed is really hard. Want to tell me what's been piling up?",
+        "I'm here with you. Sometimes it helps to name one thing at a time. What's feeling biggest right now?",
+        "That sounds like a lot. Do you want to share what's making things feel so heavy?"
+      ]
+    },
+    {
+      "tag": "positive_emotions",
+      "patterns": [
+        "I feel happy",
+        "I'm feeling good",
+        "I'm doing well",
+        "I feel great",
+        "today was good",
+        "I feel excited"
+      ],
+      "responses": [
+        "That's nice to hear. What's been going well for you?",
+        "I'm glad you're feeling that way. Want to share what's making things better?",
+        "That's great. What has been helping you feel good lately?"
+      ]
+    },
+    {
+      "tag": "self_confidence",
+      "patterns": [
+        "I have low confidence",
+        "I feel insecure",
+        "I don't believe in myself",
+        "I feel not good enough",
+        "my self esteem is low",
+        "I doubt myself"
+      ],
+      "responses": [
+        "Those feelings can be really tough. Want to talk about what's been making you doubt yourself?",
+        "I'm sorry you're feeling this way. You deserve kindness from yourself too. What's been on your mind?",
+        "Thank you for sharing that. Do you want to explore where these feelings come from?"
+      ]
+    },
+    {
+      "tag": "asking_help",
+      "patterns": [
+        "can you help me",
+        "I need help",
+        "please help me",
+        "can you support me",
+        "I need someone to talk to"
+      ],
+      "responses": [
+        "I'm here to listen and support you in a general way. Tell me what's been going on.",
+        "Of course, I'm here with you. What would you like to talk about?",
+        "I'm glad you asked. What's been troubling you lately?"
+      ]
+    },
+    {
+      "tag": "unknown",
+      "patterns": [],
+      "responses": [
+        "I'm not sure I fully understood that. Could you say it in a different way?",
+        "I may not have the best answer for that. Want to tell me more about what you mean?",
+        "I hear you, but I'm not sure how to respond to that. Can you explain a bit more?"
+      ]
+    }
+  ]
+}

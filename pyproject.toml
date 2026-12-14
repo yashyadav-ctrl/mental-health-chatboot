@@ -1,0 +1,25 @@
+[project]
+name = "mental-health-chatbot"
+version = "0.1.0"
+description = "Mental health support chatbot (Flask + NLTK + scikit-learn)"
+readme = "README.md"
+authors = [
+    { name = "Yash Yadav", email = "yashyadav88751@gmail.com" }
+]
+requires-python = ">=3.11"
+dependencies = [
+    "flask>=3.0.0",
+    "nltk>=3.8.1",
+    "scikit-learn>=1.4.0",
+    "numpy>=1.26.0",
+    "pytest>=8.0.0",
+    "matplotlib>=3.11.2",
+    "seaborn>=0.13.2",
+]
+
+[project.scripts]
+mental-health-chatbot = "mental_health_chatbot:main"
+
+[build-system]
+requires = ["uv_build>=0.13.9,<0.14.0"]
+build-backend = "uv_build"
